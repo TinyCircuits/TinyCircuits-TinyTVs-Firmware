@@ -1,3 +1,6 @@
+1.3.2
+*Fix MP4 out-of-memory error on certain TV2 videos
+
 1.3.1
 *Fix MSC mount failures on MacOS - thanks, boyetucker
 *Change saveSettings() behavior to on-USB connect
