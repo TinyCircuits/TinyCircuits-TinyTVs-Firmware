@@ -34,7 +34,7 @@
 */
 
 // Uncomment to compile debug version
-//#define DEBUGAPP (true)
+#define DEBUGAPP (true)
 
 // This include order matters
 #include <SPI.h>
@@ -785,7 +785,7 @@ bool frameWaitDurationElapsed() {
 }
 
 #ifndef TinyTVKit
-__attribute__((aligned(4))) uint16_t singleLineBuf[2][6144];
+__attribute__((aligned(4))) uint16_t singleLineBuf[2][4096];
 int lineBufIdx = 0;
 uint8_t* oldFramePtr = NULL;
 int totalDroppedFrames = 0;
